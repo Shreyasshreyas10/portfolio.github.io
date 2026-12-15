@@ -1,7 +1,19 @@
-# portfolio.github.io
-<div>https://github.com/Shreyasshreyas10/vehicle-optimization-and-traffic-control/blob/main/final.cpp</div>
-As a coder, I see this program as a comprehensive traffic management and environmental monitoring system that integrates various functionalities to enhance urban living. The code is structured into multiple classes and functions, each serving a specific purpose, such as managing traffic signals, tracking vehicles, logging violations, and monitoring CO2 emissions. The use of data structures like vectors and maps allows for efficient storage and retrieval of information, while the implementation of algorithms like Dijkstra's for shortest path calculations showcases the program's capability to handle complex navigation tasks. Additionally, the incorporation of user authentication, data logging, and real-time simulations makes this system robust and user-friendly. Overall, this code represents a significant effort to create a smart system that can adapt to various urban challenges, from traffic congestion to environmental concerns.
+# Shreyas Savant — Interactive Developer Portfolio
 
+Live site: [shreyasshreyas10.github.io/portfolio.github.io](https://shreyasshreyas10.github.io/portfolio.github.io/)
 
+An interactive, animated static portfolio connecting all flagship AI systems, collaborative full-stack/mobile contributions, algorithmic projects, and technical writing.
 
-From a viewer's perspective, this program appears to be an innovative solution designed to improve city life by managing traffic and monitoring environmental conditions. It offers a user-friendly interface that allows individuals to interact with the system easily, whether they are looking to track vehicles, find the nearest hospital, or check traffic conditions in real-time. The program's ability to log data and generate reports on traffic violations and CO2 levels provides valuable insights into urban management. Additionally, the simulation features, such as predicting traffic flow and analyzing pollution levels, highlight the system's proactive approach to addressing city challenges. Overall, this program seems to be a powerful tool for both city planners and residents, aiming to create a safer and more sustainable urban environment.
+## Featured Work & Contributions
+- **[ATLAS — AI Research Navigator](https://github.com/Shreyasshreyas10/atlas)** ([Live](https://atlas-one-inky.vercel.app))
+- **[Nyaya Legal AI](https://github.com/Shreyasshreyas10/Nyaya-Legal-AI)**
+- **[MediLinko](https://github.com/Reeshackoli/MediLinko)** *(Collaborative Contribution)*
+- **[SkipLine](https://github.com/ankitraj8042/SkipLine)** ([Live](https://skip-line.vercel.app)) *(Collaborative Contribution)*
+- **[Vehicle Optimization & Traffic Control](https://github.com/Shreyasshreyas10/vehicle-optimization-and-traffic-control)**
+- **[Personal Tech Blog](https://github.com/Shreyasshreyas10/PERSONAL_BLOG)** ([Live](https://shreyasshreyas10.github.io/PERSONAL_BLOG/))
+
+## Interactive Features
+- Interactive HTML5 Canvas constellation background & cursor spotlight
+- Connected SVG Ecosystem Map with node inspector and direct deep links
+- 3D-tilt project cards, category & tech-stack cross-filtering, and case study modals
+- Keyboard-accessible Command Palette (`Ctrl+K` / `⌘K`)

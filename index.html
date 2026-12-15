@@ -1,62 +1,453 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&amp;display=swap" rel="stylesheet">
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreyas Savant — AI Engineer &amp; Full-Stack Builder</title>
+  <meta name="description" content="Portfolio of Shreyas Savant — CS Undergrad at KLE Technological University building Agentic AI, RAG pipelines, ATLAS AI Research Navigator, Nyaya Legal AI, and full-stack systems." />
+  <meta property="og:title" content="Shreyas Savant — AI Engineer & Full-Stack Builder" />
+  <meta property="og:description" content="Explore ATLAS, Nyaya Legal AI, MediLinko, SkipLine, and connected engineering work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shreyasshreyas10.github.io/portfolio.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070b14'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%2322d3ee' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='%23f8fafc'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header>
-        <h1>Hey, I'm Shreyas Savant👋</h1>
-        <p>I am a student enjoying my life by solving more problems and trying to learn more day by day:</p>
-    </header>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <canvas id="constellation-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+  <div class="cursor-spotlight" id="cursor-spotlight" aria-hidden="true"></div>
 
-    <section>
-        <h2>🛠 Projects</h2>
-        <ul>
-            <li><strong>Vehicle Optimization and traffic control</strong>  <a href="https://github.com/Shreyasshreyas10/vehicle-optimization-and-traffic-control/blob/main/final.cpp">:code</a></li>
-    </ul>
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a href="#home" class="brand" data-scroll>
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">Shreyas<span class="brand-accent">.dev</span></span>
+      </a>
 
-        <h2>🚀 Skills</h2>
-        <ul>
-            <li>C++, C, python</li>
-            <li>Data Structures and Algorithms</li>
-            
-        </ul>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#ecosystem" class="nav-link" data-section="ecosystem">Ecosystem</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#stack" class="nav-link" data-section="stack">Stack</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">Journey</a></li>
+        <li><a href="#connect" class="nav-link" data-section="connect">Connect</a></li>
+      </ul>
 
-        <h2>🌐 Find Me Online</h2>
-        <ul>
-            <li><a href="https://github.com/Shreyasshreyas10" target="_blank">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/shreyas-savant-12762a345/" target="_blank">LinkedIn</a></li>
-        </ul>
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open quick command palette">
+          <span class="cmd-dot" aria-hidden="true"></span>
+          <span>Quick Jump</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
 
-        <h2>Portfolio Topic</h2>
-        <dl>
-            <dt>Course Name</dt>
-            <dd>Algorithmic Problem Solving</dd>
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <a href="#about" class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>CS Undergrad @ KLE Technological University · Karnataka, India</span>
+          </a>
 
-            <dt>Course Code</dt>
-            <dd>24ECSP205</dd>
+          <h1 class="hero-title">
+            Engineering <span class="gradient-text">Verifiable AI</span> &amp; Connected Systems.
+          </h1>
 
-            <dt>Name</dt>
-            <dd>Shreyas Savant</dd>
+          <div class="kinetic-line" aria-live="polite">
+            <span class="mono-prefix">&gt;_</span>
+            <span>I build </span>
+            <span class="typewriter" id="typewriter">Agentic AI Orchestration</span>
+            <span class="caret" aria-hidden="true"></span>
+          </div>
 
-            <dt>SRN</dt>
-            <dd>02FE23BCS078</dd>
+          <p class="hero-subtitle">
+            I'm <strong>Shreyas Savant</strong> — creator of <button type="button" class="inline-project-link" data-open-project="atlas">ATLAS</button> and <button type="button" class="inline-project-link" data-open-project="nyaya">Nyaya Legal AI</button>. I design high-signal RAG pipelines, citation-grounded synthesis engines, and fast full-stack apps that run reliably even on constrained hardware.
+          </p>
 
-            <dt>Course Instructor</dt>
-            <dd>Vaishali Parab</dd>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>Explore All Work</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#ecosystem" class="btn btn-secondary magnetic">
+              <span>Interactive Map</span>
+            </a>
+            <a href="https://atlas-one-inky.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <span>Launch ATLAS Live</span>
+              <span class="btn-ext" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
 
-            <dt>University</dt>
-            <dd>KLE Technological University</dd>
+          <div class="social-strip" aria-label="Direct profiles">
+            <a href="https://github.com/Shreyasshreyas10" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub &#8599;</a>
+            <a href="https://www.linkedin.com/in/shreyas-savant-82a98531a/" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn &#8599;</a>
+            <a href="https://shreyasshreyas10.github.io/PERSONAL_BLOG/" target="_blank" rel="noopener noreferrer" class="social-chip">Tech Blog &#8599;</a>
+            <button type="button" class="social-chip" id="copy-email-hero" data-email="02fe23bcs078@kletech.ac.in">Copy Email</button>
+          </div>
+        </div>
 
-            <dt>Portfolio Topic/Domain</dt>
-            <dd>Vehicle Optimization and traffic control</dd>
-        </dl>
+        <!-- Interactive Architecture Terminal -->
+        <div class="hero-visual reveal" style="--delay: 120ms;">
+          <div class="telemetry-card spotlight-card" data-tilt>
+            <div class="telemetry-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="telemetry-title">shreyas.ecosystem — live index</span>
+              <span class="telemetry-badge">ONLINE</span>
+            </div>
 
-        <blockquote>“The only way to do great work is to love what you do.” – Steve Jobs</blockquote>
+            <div class="telemetry-body">
+              <div class="telemetry-prompt">
+                <span class="t-muted">$</span> <span class="t-cyan">atlas</span> <span class="t-text">inspect --repos --connected</span>
+              </div>
+
+              <div class="telemetry-nodes">
+                <button type="button" class="t-node" data-open-project="atlas">
+                  <span class="t-node-dot dot-cyan"></span>
+                  <span class="t-node-info">
+                    <strong>ATLAS</strong>
+                    <small>OpenAlex · UMAP · HDBSCAN · Gap Discovery</small>
+                  </span>
+                  <span class="t-node-tag">LIVE &#8599;</span>
+                </button>
+
+                <button type="button" class="t-node" data-open-project="nyaya">
+                  <span class="t-node-dot dot-indigo"></span>
+                  <span class="t-node-info">
+                    <strong>Nyaya Legal AI</strong>
+                    <small>Hybrid RAG · ChromaDB · 10+ Languages · OCR</small>
+                  </span>
+                  <span class="t-node-tag">REPO</span>
+                </button>
+
+                <button type="button" class="t-node" data-open-project="medilinko">
+                  <span class="t-node-dot dot-emerald"></span>
+                  <span class="t-node-info">
+                    <strong>MediLinko</strong>
+                    <small>Flutter · Geospatial Pharmacist Search</small>
+                  </span>
+                  <span class="t-node-tag">CONTRIB</span>
+                </button>
+
+                <button type="button" class="t-node" data-open-project="skipline">
+                  <span class="t-node-dot dot-amber"></span>
+                  <span class="t-node-info">
+                    <strong>SkipLine</strong>
+                    <small>React · Node.js · QR Queue Scanner</small>
+                  </span>
+                  <span class="t-node-tag">LIVE &#8599;</span>
+                </button>
+              </div>
+
+              <div class="telemetry-stats">
+                <div class="t-stat">
+                  <span class="stat-num" data-count="6">0</span>
+                  <span class="stat-label">Public Repos &amp; Collabs</span>
+                </div>
+                <div class="t-stat">
+                  <span class="stat-num" data-count="3">0</span>
+                  <span class="stat-label">Live Deployments</span>
+                </div>
+                <div class="t-stat">
+                  <span class="stat-num" data-count="10" data-suffix="+">0</span>
+                  <span class="stat-label">Indian Languages (RAG)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- Interactive Connected Ecosystem Graph -->
+    <section id="ecosystem" class="section ecosystem-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Connected Architecture</span>
+          <h2 class="section-title">Click Any Node to Explore &amp; Launch</h2>
+          <p class="section-desc">
+            Every project, collaborative contribution, domain, and live deployment is wired into one interactive map. Hover to trace relationships, or click any node to inspect its architecture and jump straight to code or live apps.
+          </p>
+        </div>
 
-</body></html>
+        <div class="ecosystem-shell reveal">
+          <div class="ecosystem-stage" id="ecosystem-stage">
+            <svg class="ecosystem-lines" id="ecosystem-lines" aria-hidden="true"></svg>
+            <div class="ecosystem-nodes" id="ecosystem-nodes"></div>
+          </div>
+
+          <aside class="ecosystem-inspector" id="ecosystem-inspector" aria-live="polite">
+            <div class="inspector-kicker">Node Inspector</div>
+            <h3 id="inspector-title">Shreyas Savant</h3>
+            <p id="inspector-summary">
+              CS Undergrad at KLE Technological University building grounded AI systems, RAG pipelines, and full-stack software. Click any connected node on the map to inspect details or jump directly to the live repo.
+            </p>
+            <div class="inspector-tags" id="inspector-tags"></div>
+            <div class="inspector-actions" id="inspector-actions">
+              <a href="https://github.com/Shreyasshreyas10" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub Profile &#8599;</a>
+              <button type="button" class="btn btn-secondary btn-sm" id="inspector-open-modal" hidden>Open Case Study</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Contributions Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Shipped Work &amp; Contributions</span>
+          <h2 class="section-title">Projects &amp; Collaborative Engineering</h2>
+          <p class="section-desc">
+            Click any card for an interactive architecture walkthrough, verified metrics, and direct links to source code or live deployments.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all">All Work <span class="filter-count">6</span></button>
+          <button type="button" class="filter-btn" data-filter="ai">Flagship AI <span class="filter-count">2</span></button>
+          <button type="button" class="filter-btn" data-filter="contrib">Contributions <span class="filter-count">2</span></button>
+          <button type="button" class="filter-btn" data-filter="systems">Systems &amp; Web <span class="filter-count">2</span></button>
+          <button type="button" class="active-tech-pill" id="active-tech-pill" hidden>
+            <span id="active-tech-label"></span>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+
+        <!-- Applied ML & Coursework Labs -->
+        <div class="labs-block reveal">
+          <div class="labs-header">
+            <div>
+              <span class="section-eyebrow">Experiments &amp; Applied ML</span>
+              <h3>Additional Engineering &amp; Datathon Builds</h3>
+            </div>
+            <p class="labs-note">Click any lab card to inspect the methodology and engineering scope.</p>
+          </div>
+          <div class="labs-grid" id="labs-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Tech Stack Matrix -->
+    <section id="stack" class="section stack-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Interactive Capabilities</span>
+          <h2 class="section-title">Tech Stack Matrix</h2>
+          <p class="section-desc">
+            Click any technology below to filter and jump straight to the projects where I built with it.
+          </p>
+        </div>
+
+        <div class="stack-grid" id="stack-grid"></div>
+      </div>
+    </section>
+
+    <!-- Engineering Journey -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Background &amp; Progression</span>
+          <h2 class="section-title">Engineering Journey</h2>
+          <p class="section-desc">
+            B.Tech in Computer Science &amp; Engineering at KLE Technological University (Dr. M. S. Sheshgiri Campus, Belagavi) — growing from algorithmic simulations to collaborative apps and production-minded AI systems.
+          </p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item spotlight-card">
+            <span class="timeline-marker">01</span>
+            <div class="timeline-content">
+              <div class="timeline-meta">Foundations &amp; Algorithms</div>
+              <h3>Vehicle Optimization &amp; Traffic Control in C++</h3>
+              <p>Built shortest-path vehicle routing with Dijkstra's algorithm, traffic signal phase control, violation logging, and CO2 emission analytics for Algorithmic Problem Solving (24ECSP205).</p>
+              <button type="button" class="text-link" data-open-project="traffic">Inspect Architecture &rarr;</button>
+            </div>
+          </article>
+
+          <article class="timeline-item spotlight-card">
+            <span class="timeline-marker">02</span>
+            <div class="timeline-content">
+              <div class="timeline-meta">Collaborative Full-Stack &amp; Mobile</div>
+              <h3>MediLinko &amp; SkipLine Team Builds</h3>
+              <p>Shipped MongoDB geospatial pharmacist search &amp; dashboards in Flutter/Node.js for MediLinko, and live QR generation &amp; scanning workflows in React/Node.js for SkipLine.</p>
+              <div class="timeline-links">
+                <button type="button" class="text-link" data-open-project="medilinko">MediLinko &rarr;</button>
+                <button type="button" class="text-link" data-open-project="skipline">SkipLine &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item spotlight-card">
+            <span class="timeline-marker">03</span>
+            <div class="timeline-content">
+              <div class="timeline-meta">Applied RAG &amp; Multilingual AI</div>
+              <h3>Nyaya Legal AI</h3>
+              <p>Engineered a multilingual Indian legal advisory &amp; automated drafting pipeline using ChromaDB parent-child retrieval, LangGraph, Tesseract OCR, and 512MB RAM Docker container optimization.</p>
+              <button type="button" class="text-link" data-open-project="nyaya">Inspect Nyaya Legal AI &rarr;</button>
+            </div>
+          </article>
+
+          <article class="timeline-item spotlight-card">
+            <span class="timeline-marker">04</span>
+            <div class="timeline-content">
+              <div class="timeline-meta">Flagship Research Intelligence</div>
+              <h3>ATLAS — AI Research Navigator</h3>
+              <p>Built an end-to-end research intelligence platform combining OpenAlex/arXiv ingestion, UMAP + HDBSCAN topic topology, gap discovery scoring, citation-verified reviews, and institutional analytics.</p>
+              <div class="timeline-links">
+                <button type="button" class="text-link" data-open-project="atlas">Inspect ATLAS &rarr;</button>
+                <a href="https://atlas-one-inky.vercel.app" target="_blank" rel="noopener noreferrer" class="text-link">Open Live App &#8599;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section id="connect" class="section connect-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Connect Across Every Platform</h2>
+          <p class="section-desc">
+            Open to AI engineering collaborations, research tooling, and full-stack software opportunities.
+          </p>
+        </div>
+
+        <div class="connect-grid reveal">
+          <div class="connect-links">
+            <a href="https://github.com/Shreyasshreyas10" target="_blank" rel="noopener noreferrer" class="connect-card spotlight-card">
+              <span class="connect-badge">GH</span>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/Shreyasshreyas10</span>
+              </div>
+              <span class="connect-arrow">&#8599;</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/shreyas-savant-82a98531a/" target="_blank" rel="noopener noreferrer" class="connect-card spotlight-card">
+              <span class="connect-badge">IN</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>Shreyas Savant</span>
+              </div>
+              <span class="connect-arrow">&#8599;</span>
+            </a>
+
+            <a href="https://shreyasshreyas10.github.io/PERSONAL_BLOG/" target="_blank" rel="noopener noreferrer" class="connect-card spotlight-card">
+              <span class="connect-badge">BG</span>
+              <div>
+                <strong>Personal Tech Blog</strong>
+                <span>shreyasshreyas10.github.io/PERSONAL_BLOG</span>
+              </div>
+              <span class="connect-arrow">&#8599;</span>
+            </a>
+
+            <div class="connect-card spotlight-card email-card">
+              <span class="connect-badge">@</span>
+              <div>
+                <strong>Email</strong>
+                <span>02fe23bcs078@kletech.ac.in</span>
+              </div>
+              <div class="email-actions">
+                <button type="button" class="mini-btn" id="copy-email-btn">Copy</button>
+                <a href="mailto:02fe23bcs078@kletech.ac.in" class="mini-btn">Mail &#8599;</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form spotlight-card" id="contact-form">
+            <h3>Send a Quick Message</h3>
+            <p class="form-hint">Prepares your email draft directly and copies the message so nothing gets lost.</p>
+            <label class="field">
+              <span>Your Name</span>
+              <input type="text" id="contact-name" placeholder="Ada Lovelace" required />
+            </label>
+            <label class="field">
+              <span>Your Email</span>
+              <input type="email" id="contact-from" placeholder="you@example.com" required />
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea id="contact-message" rows="4" placeholder="Let's build something together..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary magnetic">Open Email Draft &amp; Copy &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Built by <strong>Shreyas Savant</strong> · KLE Technological University</p>
+      <div class="footer-links">
+        <a href="https://github.com/Shreyasshreyas10" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/Shreyasshreyas10/portfolio.github.io" target="_blank" rel="noopener noreferrer">Portfolio Source</a>
+        <a href="https://atlas-one-inky.vercel.app" target="_blank" rel="noopener noreferrer">ATLAS Live</a>
+        <a href="https://shreyasshreyas10.github.io/PERSONAL_BLOG/" target="_blank" rel="noopener noreferrer">Blog</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="modal-badge" id="modal-badge"></span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-subtitle" class="modal-subtitle"></p>
+      </div>
+      <div class="modal-body">
+        <div class="modal-flow" id="modal-flow"></div>
+        <p id="modal-description" class="modal-description"></p>
+        <div class="modal-highlights">
+          <h4>Key Engineering &amp; Contributions</h4>
+          <ul id="modal-list"></ul>
+        </div>
+        <div class="modal-tech-wrap">
+          <h4>Connected Stack <small>(click a tag to filter matching projects)</small></h4>
+          <div class="modal-tech" id="modal-tech"></div>
+        </div>
+      </div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette (Ctrl+K) -->
+  <div class="modal-backdrop" id="cmd-palette" hidden role="dialog" aria-modal="true" aria-label="Quick command palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <span class="cmd-search-icon" aria-hidden="true">&#8981;</span>
+        <input type="text" id="cmd-input" placeholder="Search projects, contributions, skills, or links..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="cmd-results" id="cmd-results" role="listbox"></ul>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
