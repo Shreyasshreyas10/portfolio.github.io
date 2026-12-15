@@ -34,10 +34,10 @@ const PROJECTS = [
     description:
       'Indian legal guidance and drafting assistant built to translate statutory jargon across RERA, Consumer Protection Act 2019, and Central Acts into clear, actionable steps.',
     highlights: [
-      'Hybrid parent-child retrieval in ChromaDB paired with keyword scoring and regex citation verification.',
+      'Built a local RAG system over 1,970 Indian legislative PDFs (146,941 indexed chunks) with 99.7% ingestion success via hybrid OCR fallback.',
+      'Hybrid parent-child retrieval in ChromaDB paired with regex citation verification to curb hallucinations.',
       'Multilingual support across 10+ Indian languages including Hindi, Kannada, Tamil, Telugu, and Marathi.',
-      'Integrated Tesseract OCR notice scanner that extracts demands, sender details, and reply deadlines.',
-      'Engineered with CPU-only PyTorch and memory caps to run smoothly inside 512MB RAM Docker containers.'
+      'Integrated Tesseract OCR notice scanning and tuned CPU-only inference for 512MB RAM Docker containers.'
     ],
     tech: ['Python', 'FastAPI', 'LangGraph', 'ChromaDB', 'Sentence Transformers', 'Ollama', 'Tesseract OCR', 'Docker']
   },
@@ -52,13 +52,13 @@ const PROJECTS = [
     repoUrl: 'https://github.com/Reeshackoli/MediLinko',
     flow: 'Patient Query -> Geospatial Map & MongoDB 2dsphere Index -> Pharmacist & User Dashboards',
     description:
-      'Cross-platform healthcare application connecting patients, doctors, and pharmacists to streamline medicine discovery, prescriptions, and pharmacy verification.',
+      'Role-based cross-platform healthcare application connecting patients, doctors, and pharmacists with medicine reminders, appointment booking, pharmacy services, and geospatial search.',
     highlights: [
-      'Built the Geospatial Pharmacist Map and location-aware search workflow.',
-      'Implemented MongoDB geospatial indexing for fast nearby pharmacy lookup.',
-      'Developed Pharmacist and User dashboards along with profile verification flows.'
+      'Built the Geospatial Pharmacist Map and location-aware search backed by MongoDB geospatial indexing.',
+      'Developed REST APIs with JWT authentication, Pharmacist & User dashboards, and profile verification flows.',
+      'Integrated Firebase real-time notifications for timely medicine reminders and appointment updates.'
     ],
-    tech: ['Flutter', 'Dart', 'Node.js', 'MongoDB']
+    tech: ['Flutter', 'Dart', 'Node.js', 'MongoDB', 'Firebase']
   },
   {
     id: 'skipline',
@@ -138,18 +138,19 @@ const LABS = [
   },
   {
     id: 'mars-seg',
-    title: 'Semantic Segmentation of Mars Terrain',
-    subtitle: 'Deep Learning Vision for Planetary Rover Path Planning',
-    roleLabel: 'Computer Vision Lab',
+    title: 'Mars Surface Terrain Segmentation (ICCCT 2026)',
+    subtitle: 'SegFormer-MiT-B0 Transformer Vision · Published at Springer ICCCT 2026',
+    roleLabel: 'Springer Paper',
     badgeClass: 'badge-ai',
-    flow: 'Martian Surface Imagery -> Pixel-Wise Segmentation Model -> Traversability Masks',
+    flow: 'Curiosity & Perseverance Rover Data -> SegFormer-MiT-B0 -> Weighted Class Training -> Path Planning',
     description:
-      'Deep learning semantic segmentation pipeline classifying Martian surface classes (sand, bedrock, soil, rocks) to support safe autonomous rover navigation.',
+      'Trained SegFormer-MiT-B0 on NASA Curiosity and Perseverance rover imagery for semantic segmentation of Martian terrain to aid autonomous rover path planning. Research published at ICCCT 2026 (Springer – Algorithms for Intelligent Systems series).',
     highlights: [
-      'Trained pixel-level segmentation models to distinguish terrain hazards from traversable paths.',
-      'Generated visual overlay masks for rover trajectory analysis.'
+      'Trained SegFormer-MiT-B0 across multi-level Martian terrain challenges using PyTorch and Hugging Face.',
+      'Addressed severe terrain class imbalance via weighted training on critical rover navigation classes.',
+      'Published paper: "Enhancing Mars Surface Interpretation Using Transformer Models Trained Across Multi-Level Terrain Challenges" (ICCCT 2026, Springer).'
     ],
-    tech: ['Python', 'PyTorch', 'Deep Learning']
+    tech: ['Python', 'PyTorch', 'SegFormer', 'Hugging Face', 'Deep Learning']
   },
   {
     id: 'student-reg',
@@ -168,21 +169,54 @@ const LABS = [
   }
 ];
 
+const CERTIFICATIONS = [
+  {
+    title: 'Practical AWS for DevOps: Exploring AWS DevOps Services',
+    issuer: 'Infosys Springboard',
+    year: '2026',
+    tags: ['Docker', 'Vercel']
+  },
+  {
+    title: 'Deloitte Australia — Data Analytics Job Simulation',
+    issuer: 'Deloitte',
+    year: '2025',
+    tags: ['Python', 'SQL']
+  },
+  {
+    title: 'DevOps Mindset',
+    issuer: 'Infosys Springboard',
+    year: '2025',
+    tags: ['Docker', 'GitHub Pages']
+  },
+  {
+    title: 'TCS iON Career Edge — Young Professional',
+    issuer: 'TCS iON',
+    year: '2025',
+    tags: []
+  },
+  {
+    title: 'Introduction to Machine Learning',
+    issuer: 'NPTEL',
+    year: '2025',
+    tags: ['Python', 'PyTorch', 'scikit-learn']
+  }
+];
+
 const STACK_GROUPS = [
   {
     title: 'Languages & Core',
-    items: ['Python', 'TypeScript', 'JavaScript', 'Dart', 'C++', 'SQL', 'HTML5', 'CSS3']
+    items: ['Python', 'TypeScript', 'JavaScript', 'Java', 'Dart', 'C++', 'C', 'SQL', 'HTML5', 'CSS3']
   },
   {
-    title: 'AI, RAG & Data Science',
-    items: ['LangGraph', 'ChromaDB', 'Sentence Transformers', 'UMAP', 'HDBSCAN', 'PyTorch', 'scikit-learn', 'Ollama', 'Tesseract OCR']
+    title: 'AI, RAG & Deep Learning',
+    items: ['LangGraph', 'ChromaDB', 'Sentence Transformers', 'UMAP', 'HDBSCAN', 'PyTorch', 'TensorFlow', 'SegFormer', 'Hugging Face', 'scikit-learn', 'Ollama', 'Tesseract OCR']
   },
   {
     title: 'Backend & Databases',
-    items: ['FastAPI', 'Node.js', 'SQLAlchemy', 'SQLite', 'MongoDB']
+    items: ['FastAPI', 'Node.js', 'SQLAlchemy', 'SQLite', 'MongoDB', 'Firebase']
   },
   {
-    title: 'Frontend, Mobile & Cloud',
+    title: 'Frontend, Mobile & DevOps',
     items: ['React', 'Tailwind CSS', 'Flutter', 'Plotly', 'Recharts', 'Docker', 'Vercel', 'GitHub Pages']
   }
 ];
@@ -784,6 +818,41 @@ function renderLabs() {
   });
 }
 
+function renderCerts() {
+  const grid = document.getElementById('certs-grid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  CERTIFICATIONS.forEach((cert) => {
+    const card = document.createElement('article');
+    card.className = 'cert-card spotlight-card';
+
+    const top = document.createElement('div');
+    top.className = 'exp-card-top';
+    top.innerHTML = `<span class="cert-issuer">${cert.issuer}</span><span class="exp-year">${cert.year}</span>`;
+    card.appendChild(top);
+
+    const h4 = document.createElement('h4');
+    h4.textContent = cert.title;
+    card.appendChild(h4);
+
+    if (cert.tags.length) {
+      const row = document.createElement('div');
+      row.className = 'tag-row';
+      cert.tags.forEach((tag) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'tech-tag';
+        btn.textContent = tag;
+        btn.addEventListener('click', () => filterByTech(tag));
+        row.appendChild(btn);
+      });
+      card.appendChild(row);
+    }
+
+    grid.appendChild(card);
+  });
+}
+
 function renderStack() {
   const grid = document.getElementById('stack-grid');
   if (!grid) return;
@@ -952,10 +1021,28 @@ function getCommandEntries() {
       action: () => window.open('https://www.linkedin.com/in/shreyas-savant-82a98531a/', '_blank', 'noopener,noreferrer')
     },
     {
-      title: 'Copy Email (02fe23bcs078@kletech.ac.in)',
-      sub: 'Copy email address to clipboard',
+      title: 'Springer Paper — Mars Surface Interpretation (ICCCT 2026)',
+      sub: 'SegFormer-MiT-B0 on Curiosity & Perseverance rover data',
+      type: 'PUBLICATION',
+      action: () => openProjectModal('mars-seg')
+    },
+    {
+      title: 'Experience, Leadership & Certifications',
+      sub: 'HR & Literary Club Secretary, ArcStack Deputy GS, 5 Certifications',
+      type: 'SECTION',
+      action: () => document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' })
+    },
+    {
+      title: 'Copy Email (shreyassavant1045@gmail.com)',
+      sub: 'Copy primary email address to clipboard',
       type: 'ACTION',
-      action: () => copyText('02fe23bcs078@kletech.ac.in', 'Email')
+      action: () => copyText('shreyassavant1045@gmail.com', 'Email')
+    },
+    {
+      title: 'Copy Phone (+91 7019864016)',
+      sub: 'Copy phone number to clipboard',
+      type: 'ACTION',
+      action: () => copyText('+91 7019864016', 'Phone')
     }
   ];
 
@@ -1100,10 +1187,13 @@ function initEvents() {
   });
 
   document.getElementById('copy-email-hero')?.addEventListener('click', () => {
-    copyText('02fe23bcs078@kletech.ac.in', 'Email');
+    copyText('shreyassavant1045@gmail.com', 'Email');
   });
   document.getElementById('copy-email-btn')?.addEventListener('click', () => {
-    copyText('02fe23bcs078@kletech.ac.in', 'Email');
+    copyText('shreyassavant1045@gmail.com', 'Email');
+  });
+  document.getElementById('copy-phone-btn')?.addEventListener('click', () => {
+    copyText('+91 7019864016', 'Phone');
   });
 
   document.getElementById('contact-form')?.addEventListener('submit', (e) => {
@@ -1114,7 +1204,7 @@ function initEvents() {
     const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${from}\n\n${message}`);
     copyText(`From: ${name} (${from})\n\n${message}`, 'Message');
-    window.location.href = `mailto:02fe23bcs078@kletech.ac.in?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:shreyassavant1045@gmail.com?subject=${subject}&body=${body}`;
   });
 }
 
@@ -1124,6 +1214,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderEcosystem();
   renderProjects();
   renderLabs();
+  renderCerts();
   renderStack();
   initEvents();
   initScrollEffects();
