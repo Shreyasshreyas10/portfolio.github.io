@@ -12,7 +12,7 @@ const PROJECTS = [
     repoUrl: 'https://github.com/Shreyasshreyas10/atlas',
     flow: 'OpenAlex & arXiv -> all-MiniLM-L6-v2 -> 5D UMAP + HDBSCAN -> Gap Score & Verified Review',
     description:
-      'Interactive research intelligence platform that collects real scholarly papers, maps semantic topic landscapes with 10-year trend trajectories, uncovers under-explored cross-topic gaps, checks hypothesis overlap, and writes citation-verified literature reviews.',
+      'Interactive research intelligence platform that collects real scholarly papers, maps semantic topic landscapes with 10-year trend trajectories, uncovers under-explored cross-topic gaps, and writes citation-verified literature reviews.',
     highlights: [
       'Ingests real scientific literature from OpenAlex and arXiv with zero fabricated citations.',
       'Projects 384D embeddings into 5D/2D manifolds via UMAP and clusters topics adaptively with HDBSCAN.',
@@ -30,11 +30,11 @@ const PROJECTS = [
     badgeClass: 'badge-ai',
     liveUrl: '',
     repoUrl: 'https://github.com/Shreyasshreyas10/Nyaya-Legal-AI',
-    flow: 'Query / Notice Scan -> Multilingual Translation -> Hybrid ChromaDB RAG -> Plain-Language Advice',
+    flow: '1,970 Legal PDFs -> Hybrid ChromaDB (146K Chunks) -> Multilingual Translation -> Verified Advice',
     description:
-      'Indian legal guidance and drafting assistant built to translate statutory jargon across RERA, Consumer Protection Act 2019, and Central Acts into clear, actionable steps.',
+      'Local RAG advisory and procedural drafting system over 1,970 Indian legislative PDFs, built to translate statutory jargon across RERA, Consumer Protection Act 2019, and Central Acts into plain-language guidance.',
     highlights: [
-      'Built a local RAG system over 1,970 Indian legislative PDFs (146,941 indexed chunks) with 99.7% ingestion success via hybrid OCR fallback.',
+      'Indexed 146,941 text chunks across 1,970 Indian legislative PDFs with 99.7% ingestion success via OCR fallback.',
       'Hybrid parent-child retrieval in ChromaDB paired with regex citation verification to curb hallucinations.',
       'Multilingual support across 10+ Indian languages including Hindi, Kannada, Tamil, Telugu, and Marathi.',
       'Integrated Tesseract OCR notice scanning and tuned CPU-only inference for 512MB RAM Docker containers.'
@@ -42,15 +42,34 @@ const PROJECTS = [
     tech: ['Python', 'FastAPI', 'LangGraph', 'ChromaDB', 'Sentence Transformers', 'Ollama', 'Tesseract OCR', 'Docker']
   },
   {
+    id: 'mars-seg',
+    title: 'Mars Surface Terrain Segmentation',
+    subtitle: 'SegFormer-MiT-B0 Transformer Vision · Published at Springer ICCCT 2026',
+    category: 'ai',
+    roleLabel: 'Springer Paper',
+    badgeClass: 'badge-ai',
+    liveUrl: '',
+    repoUrl: '',
+    flow: 'Curiosity & Perseverance Imagery -> SegFormer-MiT-B0 -> Weighted Loss -> Autonomous Path Planning',
+    description:
+      'Trained SegFormer-MiT-B0 on NASA Curiosity and Perseverance rover imagery for semantic segmentation of Martian terrain to aid autonomous rover path planning. Published at ICCCT 2026 (Springer – Algorithms for Intelligent Systems series).',
+    highlights: [
+      'Trained SegFormer-MiT-B0 across multi-level Martian terrain challenges using PyTorch and Hugging Face.',
+      'Addressed severe terrain class imbalance via weighted training on critical rover navigation classes.',
+      'Published paper: "Enhancing Mars Surface Interpretation Using Transformer Models Trained Across Multi-Level Terrain Challenges" (ICCCT 2026, Springer).'
+    ],
+    tech: ['Python', 'PyTorch', 'SegFormer', 'Hugging Face', 'Deep Learning']
+  },
+  {
     id: 'medilinko',
     title: 'MediLinko',
-    subtitle: 'Smart Healthcare & Geospatial Pharmacist Discovery Platform',
+    subtitle: 'Role-Based Healthcare Platform & Geospatial Pharmacist Search',
     category: 'contrib',
     roleLabel: 'Contribution',
     badgeClass: 'badge-contrib',
     liveUrl: '',
     repoUrl: 'https://github.com/Reeshackoli/MediLinko',
-    flow: 'Patient Query -> Geospatial Map & MongoDB 2dsphere Index -> Pharmacist & User Dashboards',
+    flow: 'Patient App -> MongoDB 2dsphere & JWT APIs -> Pharmacist Map & Firebase Notifications',
     description:
       'Role-based cross-platform healthcare application connecting patients, doctors, and pharmacists with medicine reminders, appointment booking, pharmacy services, and geospatial search.',
     highlights: [
@@ -91,7 +110,7 @@ const PROJECTS = [
     codeUrl: 'https://github.com/Shreyasshreyas10/vehicle-optimization-and-traffic-control/blob/main/final.cpp',
     flow: 'Road Network Graph -> Dijkstra Shortest Path -> Signal Timing & CO2 Telemetry',
     description:
-      'Intelligent urban traffic flow optimization and vehicle routing simulation in C++ (Algorithmic Problem Solving — 24ECSP205) featuring shortest-path navigation, violation tracking, and environmental monitoring.',
+      'Intelligent urban traffic flow optimization and vehicle routing simulation in C++ featuring shortest-path navigation, violation tracking, and environmental emissions monitoring.',
     highlights: [
       'Implemented Dijkstra shortest-path routing for emergency/hospital reachability and traffic balancing.',
       'Modeled dynamic traffic signal phases, vehicle tracking, and violation logging using STL maps and vectors.',
@@ -120,12 +139,12 @@ const PROJECTS = [
   }
 ];
 
-const LABS = [
+const EXTRA_BUILDS = [
   {
     id: 'wids-adhd',
     title: 'WiDS Datathon 2025 — ADHD Prediction',
     subtitle: 'Competitive Tabular ML Classification Pipeline',
-    roleLabel: 'Applied ML Lab',
+    roleLabel: 'Applied ML',
     badgeClass: 'badge-ai',
     flow: 'Tabular Clinical Features -> Preprocessing & Feature Engineering -> Ensemble Classification',
     description:
@@ -135,22 +154,6 @@ const LABS = [
       'Evaluated tree-based and linear classifiers using cross-validation metrics.'
     ],
     tech: ['Python', 'scikit-learn', 'Machine Learning']
-  },
-  {
-    id: 'mars-seg',
-    title: 'Mars Surface Terrain Segmentation (ICCCT 2026)',
-    subtitle: 'SegFormer-MiT-B0 Transformer Vision · Published at Springer ICCCT 2026',
-    roleLabel: 'Springer Paper',
-    badgeClass: 'badge-ai',
-    flow: 'Curiosity & Perseverance Rover Data -> SegFormer-MiT-B0 -> Weighted Class Training -> Path Planning',
-    description:
-      'Trained SegFormer-MiT-B0 on NASA Curiosity and Perseverance rover imagery for semantic segmentation of Martian terrain to aid autonomous rover path planning. Research published at ICCCT 2026 (Springer – Algorithms for Intelligent Systems series).',
-    highlights: [
-      'Trained SegFormer-MiT-B0 across multi-level Martian terrain challenges using PyTorch and Hugging Face.',
-      'Addressed severe terrain class imbalance via weighted training on critical rover navigation classes.',
-      'Published paper: "Enhancing Mars Surface Interpretation Using Transformer Models Trained Across Multi-Level Terrain Challenges" (ICCCT 2026, Springer).'
-    ],
-    tech: ['Python', 'PyTorch', 'SegFormer', 'Hugging Face', 'Deep Learning']
   },
   {
     id: 'student-reg',
@@ -169,69 +172,37 @@ const LABS = [
   }
 ];
 
-const CERTIFICATIONS = [
-  {
-    title: 'Practical AWS for DevOps: Exploring AWS DevOps Services',
-    issuer: 'Infosys Springboard',
-    year: '2026',
-    tags: ['Docker', 'Vercel']
-  },
-  {
-    title: 'Deloitte Australia — Data Analytics Job Simulation',
-    issuer: 'Deloitte',
-    year: '2025',
-    tags: ['Python', 'SQL']
-  },
-  {
-    title: 'DevOps Mindset',
-    issuer: 'Infosys Springboard',
-    year: '2025',
-    tags: ['Docker', 'GitHub Pages']
-  },
-  {
-    title: 'TCS iON Career Edge — Young Professional',
-    issuer: 'TCS iON',
-    year: '2025',
-    tags: []
-  },
-  {
-    title: 'Introduction to Machine Learning',
-    issuer: 'NPTEL',
-    year: '2025',
-    tags: ['Python', 'PyTorch', 'scikit-learn']
-  }
-];
-
 const STACK_GROUPS = [
   {
-    title: 'Languages & Core',
-    items: ['Python', 'TypeScript', 'JavaScript', 'Java', 'Dart', 'C++', 'C', 'SQL', 'HTML5', 'CSS3']
+    title: 'Languages',
+    items: ['Python', 'TypeScript', 'JavaScript', 'Java', 'Dart', 'C++', 'C', 'SQL']
   },
   {
-    title: 'AI, RAG & Deep Learning',
+    title: 'AI & Deep Learning',
     items: ['LangGraph', 'ChromaDB', 'Sentence Transformers', 'UMAP', 'HDBSCAN', 'PyTorch', 'TensorFlow', 'SegFormer', 'Hugging Face', 'scikit-learn', 'Ollama', 'Tesseract OCR']
   },
   {
-    title: 'Backend & Databases',
+    title: 'Backend & Data',
     items: ['FastAPI', 'Node.js', 'SQLAlchemy', 'SQLite', 'MongoDB', 'Firebase']
   },
   {
-    title: 'Frontend, Mobile & DevOps',
+    title: 'Frontend & Cloud',
     items: ['React', 'Tailwind CSS', 'Flutter', 'Plotly', 'Recharts', 'Docker', 'Vercel', 'GitHub Pages']
   }
 ];
 
 const ECO_NODES = [
-  { id: 'hub', label: 'Shreyas Savant', x: 50, y: 50, kind: 'hub', links: ['dom-ai', 'dom-web', 'dom-sys'] },
-  { id: 'dom-ai', label: 'AI & RAG Systems', x: 25, y: 27, kind: 'domain', links: ['hub', 'atlas', 'nyaya'] },
-  { id: 'dom-web', label: 'Full-Stack & Mobile', x: 75, y: 27, kind: 'domain', links: ['hub', 'medilinko', 'skipline'] },
-  { id: 'dom-sys', label: 'Systems & Writing', x: 50, y: 80, kind: 'domain', links: ['hub', 'traffic', 'blog'] },
-  { id: 'atlas', label: 'ATLAS', x: 14, y: 52, kind: 'project', projectId: 'atlas', links: ['dom-ai'] },
-  { id: 'nyaya', label: 'Nyaya Legal AI', x: 28, y: 11, kind: 'project', projectId: 'nyaya', links: ['dom-ai'] },
-  { id: 'medilinko', label: 'MediLinko', x: 74, y: 11, kind: 'project', projectId: 'medilinko', links: ['dom-web'] },
-  { id: 'skipline', label: 'SkipLine', x: 87, y: 52, kind: 'project', projectId: 'skipline', links: ['dom-web'] },
-  { id: 'traffic', label: 'Traffic Opt (C++)', x: 24, y: 86, kind: 'project', projectId: 'traffic', links: ['dom-sys'] },
-  { id: 'blog', label: 'Tech Blog', x: 76, y: 86, kind: 'project', projectId: 'blog', links: ['dom-sys'] }
+  { id: 'hub', label: 'Shreyas Savant', x: 50, y: 50, kind: 'hub' },
+  { id: 'dom-ai', label: 'AI & Research', x: 26, y: 26, kind: 'domain' },
+  { id: 'dom-web', label: 'Full-Stack & Mobile', x: 75, y: 26, kind: 'domain' },
+  { id: 'dom-sys', label: 'Systems & Writing', x: 50, y: 80, kind: 'domain' },
+  { id: 'atlas', label: 'ATLAS', x: 12, y: 50, kind: 'project', projectId: 'atlas' },
+  { id: 'nyaya', label: 'Nyaya Legal AI', x: 24, y: 10, kind: 'project', projectId: 'nyaya' },
+  { id: 'mars-seg', label: 'Mars SegFormer', x: 48, y: 11, kind: 'project', projectId: 'mars-seg' },
+  { id: 'medilinko', label: 'MediLinko', x: 74, y: 10, kind: 'project', projectId: 'medilinko' },
+  { id: 'skipline', label: 'SkipLine', x: 88, y: 50, kind: 'project', projectId: 'skipline' },
+  { id: 'traffic', label: 'Traffic Opt (C++)', x: 24, y: 86, kind: 'project', projectId: 'traffic' },
+  { id: 'blog', label: 'Tech Blog', x: 76, y: 86, kind: 'project', projectId: 'blog' }
 ];
 
 const ECO_EDGES = [
@@ -240,6 +211,7 @@ const ECO_EDGES = [
   ['hub', 'dom-sys'],
   ['dom-ai', 'atlas'],
   ['dom-ai', 'nyaya'],
+  ['dom-ai', 'mars-seg'],
   ['dom-web', 'medilinko'],
   ['dom-web', 'skipline'],
   ['dom-sys', 'traffic'],
@@ -253,31 +225,31 @@ const DOMAIN_INFO = {
     kicker: 'Central Hub',
     title: 'Shreyas Savant',
     summary:
-      'CS Undergrad at KLE Technological University building verifiable AI pipelines, multi-agent RAG workflows, and full-stack software. Click any node on the map to inspect its architecture or launch the repo.',
+      'CS Undergrad at KLE Technological University and Springer ICCCT 2026 author building verifiable AI pipelines, semantic research systems, and full-stack software. Click any node to explore or launch.',
     tags: ['KLE Tech', 'Agentic AI', 'RAG', 'Full-Stack'],
     repoUrl: 'https://github.com/Shreyasshreyas10'
   },
   'dom-ai': {
     kicker: 'Domain · Artificial Intelligence',
-    title: 'AI, RAG & Research Intelligence',
+    title: 'AI, RAG & Computer Vision',
     summary:
-      'Designing deterministic citation verification, semantic topic manifolds (UMAP/HDBSCAN), hybrid parent-child vector retrieval, and multilingual legal & scientific workflows.',
-    tags: ['FastAPI', 'LangGraph', 'ChromaDB', 'UMAP', 'HDBSCAN'],
+      'Citation-grounded research navigation (ATLAS), 1,970-PDF legal RAG (Nyaya), and published SegFormer Mars terrain segmentation (Springer ICCCT 2026).',
+    tags: ['FastAPI', 'LangGraph', 'ChromaDB', 'PyTorch', 'UMAP'],
     repoUrl: 'https://github.com/Shreyasshreyas10/atlas'
   },
   'dom-web': {
     kicker: 'Domain · Product Engineering',
     title: 'Full-Stack Web & Mobile Collabs',
     summary:
-      'Collaborative team software spanning Flutter geospatial pharmacy search with MongoDB and React + Node.js virtual queuing with live QR scanning.',
-    tags: ['Flutter', 'React', 'Node.js', 'MongoDB', 'Vercel'],
+      'Collaborative team software spanning Flutter geospatial pharmacy search with MongoDB & Firebase and React + Node.js virtual queuing with live QR scanning.',
+    tags: ['Flutter', 'React', 'Node.js', 'MongoDB', 'Firebase'],
     repoUrl: 'https://github.com/ankitraj8042/SkipLine'
   },
   'dom-sys': {
     kicker: 'Domain · Algorithms & Writing',
     title: 'Systems Simulation & Tech Writing',
     summary:
-      'Graph-based C++ urban traffic routing & emissions simulation paired with technical essays on frontend architecture and software engineering.',
+      'Graph-based C++ urban traffic routing & emissions simulation paired with technical essays on frontend engineering and workflows.',
     tags: ['C++', 'Dijkstra', 'HTML5', 'CSS3', 'JavaScript'],
     repoUrl: 'https://github.com/Shreyasshreyas10/vehicle-optimization-and-traffic-control'
   }
@@ -289,11 +261,12 @@ let activeEcoId = 'hub';
 let selectedCmdIndex = 0;
 
 function getItemById(id) {
-  return PROJECTS.find((p) => p.id === id) || LABS.find((l) => l.id === id) || null;
+  return PROJECTS.find((p) => p.id === id) || EXTRA_BUILDS.find((b) => b.id === id) || null;
 }
 
 function showToast(message) {
   const toast = document.getElementById('toast');
+  if (!toast) return;
   toast.textContent = message;
   toast.classList.add('show');
   window.clearTimeout(showToast._timer);
@@ -321,13 +294,13 @@ function initConstellation() {
   let width = (canvas.width = window.innerWidth);
   let height = (canvas.height = window.innerHeight);
   const pointer = { x: -9999, y: -9999 };
-  const count = Math.min(72, Math.max(32, Math.floor((width * height) / 24000)));
+  const count = Math.min(68, Math.max(28, Math.floor((width * height) / 26000)));
   const particles = Array.from({ length: count }, () => ({
     x: Math.random() * width,
     y: Math.random() * height,
-    vx: (Math.random() - 0.5) * 0.42,
-    vy: (Math.random() - 0.5) * 0.42,
-    r: Math.random() * 1.6 + 0.9
+    vx: (Math.random() - 0.5) * 0.38,
+    vy: (Math.random() - 0.5) * 0.38,
+    r: Math.random() * 1.5 + 0.9
   }));
 
   window.addEventListener('resize', () => {
@@ -353,13 +326,13 @@ function initConstellation() {
       const dym = p.y - pointer.y;
       const distM = Math.hypot(dxm, dym);
       if (distM < 130 && distM > 0) {
-        p.x += (dxm / distM) * 0.6;
-        p.y += (dym / distM) * 0.6;
+        p.x += (dxm / distM) * 0.55;
+        p.y += (dym / distM) * 0.55;
       }
 
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(34, 211, 238, 0.55)';
+      ctx.fillStyle = 'rgba(34, 211, 238, 0.5)';
       ctx.fill();
 
       for (let j = i + 1; j < particles.length; j++) {
@@ -369,7 +342,7 @@ function initConstellation() {
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(q.x, q.y);
-          ctx.strokeStyle = `rgba(129, 140, 248, ${(1 - dist / 135) * 0.24})`;
+          ctx.strokeStyle = `rgba(129, 140, 248, ${(1 - dist / 135) * 0.22})`;
           ctx.lineWidth = 1;
           ctx.stroke();
         }
@@ -379,7 +352,7 @@ function initConstellation() {
         ctx.beginPath();
         ctx.moveTo(p.x, p.y);
         ctx.lineTo(pointer.x, pointer.y);
-        ctx.strokeStyle = `rgba(34, 211, 238, ${(1 - distM / 160) * 0.35})`;
+        ctx.strokeStyle = `rgba(34, 211, 238, ${(1 - distM / 160) * 0.34})`;
         ctx.lineWidth = 1.1;
         ctx.stroke();
       }
@@ -396,7 +369,7 @@ function initTypewriter() {
   const phrases = [
     'Agentic AI & Multi-Agent Systems',
     'Citation-Verified RAG Pipelines',
-    'Semantic Topic & Gap Discovery',
+    'Transformer Vision & Topic Maps',
     'Fast Full-Stack & Mobile Apps'
   ];
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -427,13 +400,58 @@ function initTypewriter() {
         setTimeout(step, 1750);
         return;
       }
-      setTimeout(step, 58);
+      setTimeout(step, 56);
     }
   }
-  setTimeout(step, 1600);
+  setTimeout(step, 1500);
 }
 
-/* Scroll Progress, Reveals & Nav Active */
+/* Magnetic Buttons + Spotlight + 3D Tilt */
+function initInteractiveMotion() {
+  const spotlight = document.getElementById('cursor-spotlight');
+  const coarse = window.matchMedia('(pointer: coarse)').matches;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (coarse || reduced) return;
+
+  window.addEventListener('mousemove', (e) => {
+    if (spotlight) {
+      spotlight.style.opacity = '1';
+      spotlight.style.left = `${e.clientX}px`;
+      spotlight.style.top = `${e.clientY}px`;
+    }
+  });
+
+  document.addEventListener('mousemove', (e) => {
+    const card = e.target.closest('.spotlight-card');
+    if (card) {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      if (card.hasAttribute('data-tilt')) {
+        const rx = (((e.clientY - rect.top) / rect.height) - 0.5) * -6;
+        const ry = (((e.clientX - rect.left) / rect.width) - 0.5) * 6;
+        card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+      }
+    }
+
+    const mag = e.target.closest('.magnetic');
+    if (mag) {
+      const r = mag.getBoundingClientRect();
+      const dx = (e.clientX - (r.left + r.width / 2)) * 0.14;
+      const dy = (e.clientY - (r.top + r.height / 2)) * 0.14;
+      mag.style.transform = `translate(${dx}px, ${dy}px)`;
+    }
+  });
+
+  document.addEventListener('mouseout', (e) => {
+    const card = e.target.closest('[data-tilt]');
+    if (card && !card.contains(e.relatedTarget)) card.style.transform = '';
+    const mag = e.target.closest('.magnetic');
+    if (mag && !mag.contains(e.relatedTarget)) mag.style.transform = '';
+  });
+}
+
+/* Scroll Progress, Reveals & Counters */
 function initScrollEffects() {
   const progress = document.getElementById('scroll-progress');
   const sections = document.querySelectorAll('main > section[id]');
@@ -445,11 +463,9 @@ function initScrollEffects() {
     if (progress && docHeight > 0) {
       progress.style.width = `${Math.min(100, (scrollTop / docHeight) * 100)}%`;
     }
-
     let current = 'home';
     sections.forEach((sec) => {
-      const top = sec.offsetTop - 160;
-      if (scrollTop >= top) current = sec.id;
+      if (scrollTop >= sec.offsetTop - 180) current = sec.id;
     });
     navLinks.forEach((link) => {
       link.classList.toggle('active', link.dataset.section === current);
@@ -468,7 +484,7 @@ function initScrollEffects() {
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.1 }
   );
   document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
@@ -478,60 +494,21 @@ function initScrollEffects() {
         if (!entry.isIntersecting) return;
         const el = entry.target;
         const target = Number(el.dataset.count || 0);
-        const suffix = el.dataset.suffix || '';
         const start = performance.now();
-        const dur = 900;
+        const dur = 850;
         function animateCount(now) {
           const t = Math.min(1, (now - start) / dur);
           const eased = 1 - Math.pow(1 - t, 3);
-          el.textContent = `${Math.round(target * eased)}${suffix}`;
+          el.textContent = String(Math.round(target * eased));
           if (t < 1) requestAnimationFrame(animateCount);
         }
         requestAnimationFrame(animateCount);
         countObserver.unobserve(el);
       });
     },
-    { threshold: 0.5 }
+    { threshold: 0.4 }
   );
   document.querySelectorAll('.stat-num[data-count]').forEach((el) => countObserver.observe(el));
-}
-
-/* Pointer Spotlight & 3D Card Tilt */
-function initSpotlightAndTilt() {
-  const spotlight = document.getElementById('cursor-spotlight');
-  const coarse = window.matchMedia('(pointer: coarse)').matches;
-  if (coarse) return;
-
-  window.addEventListener('mousemove', (e) => {
-    if (spotlight) {
-      spotlight.style.opacity = '1';
-      spotlight.style.left = `${e.clientX}px`;
-      spotlight.style.top = `${e.clientY}px`;
-    }
-  });
-
-  document.addEventListener('mousemove', (e) => {
-    const card = e.target.closest('.spotlight-card');
-    if (!card) return;
-    const rect = card.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    card.style.setProperty('--mx', `${x}px`);
-    card.style.setProperty('--my', `${y}px`);
-
-    if (card.hasAttribute('data-tilt')) {
-      const rx = ((y / rect.height) - 0.5) * -7;
-      const ry = ((x / rect.width) - 0.5) * 7;
-      card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg)`;
-    }
-  });
-
-  document.addEventListener('mouseout', (e) => {
-    const card = e.target.closest('[data-tilt]');
-    if (card && !card.contains(e.relatedTarget)) {
-      card.style.transform = '';
-    }
-  });
 }
 
 /* Ecosystem Interactive Graph */
@@ -542,22 +519,32 @@ function renderEcosystem() {
 
   svg.innerHTML = '';
   container.innerHTML = '';
-
   const nodeMap = new Map(ECO_NODES.map((n) => [n.id, n]));
 
   ECO_EDGES.forEach(([aId, bId]) => {
     const a = nodeMap.get(aId);
     const b = nodeMap.get(bId);
     if (!a || !b) return;
-    const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-    line.setAttribute('x1', `${a.x}%`);
-    line.setAttribute('y1', `${a.y}%`);
-    line.setAttribute('x2', `${b.x}%`);
-    line.setAttribute('y2', `${b.y}%`);
-    line.dataset.a = aId;
-    line.dataset.b = bId;
-    line.classList.add('eco-edge');
-    svg.appendChild(line);
+
+    const base = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    base.setAttribute('x1', `${a.x}%`);
+    base.setAttribute('y1', `${a.y}%`);
+    base.setAttribute('x2', `${b.x}%`);
+    base.setAttribute('y2', `${b.y}%`);
+    base.dataset.a = aId;
+    base.dataset.b = bId;
+    base.classList.add('eco-edge');
+    svg.appendChild(base);
+
+    const pulse = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    pulse.setAttribute('x1', `${a.x}%`);
+    pulse.setAttribute('y1', `${a.y}%`);
+    pulse.setAttribute('x2', `${b.x}%`);
+    pulse.setAttribute('y2', `${b.y}%`);
+    pulse.dataset.a = aId;
+    pulse.dataset.b = bId;
+    pulse.classList.add('eco-edge', 'eco-edge-pulse');
+    svg.appendChild(pulse);
   });
 
   ECO_NODES.forEach((node) => {
@@ -616,7 +603,6 @@ function selectEcosystemNode(id) {
   const summary = document.getElementById('inspector-summary');
   const tagsWrap = document.getElementById('inspector-tags');
   const actionsWrap = document.getElementById('inspector-actions');
-
   const node = ECO_NODES.find((n) => n.id === id);
   if (!node) return;
 
@@ -630,7 +616,7 @@ function selectEcosystemNode(id) {
     title.textContent = proj.title;
     summary.textContent = proj.description;
 
-    proj.tech.slice(0, 6).forEach((t) => {
+    proj.tech.slice(0, 5).forEach((t) => {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'tech-tag';
@@ -656,13 +642,15 @@ function selectEcosystemNode(id) {
       actionsWrap.appendChild(liveA);
     }
 
-    const repoA = document.createElement('a');
-    repoA.href = proj.repoUrl;
-    repoA.target = '_blank';
-    repoA.rel = 'noopener noreferrer';
-    repoA.className = 'btn btn-secondary btn-sm';
-    repoA.textContent = 'GitHub Repo \u2197';
-    actionsWrap.appendChild(repoA);
+    if (proj.repoUrl) {
+      const repoA = document.createElement('a');
+      repoA.href = proj.repoUrl;
+      repoA.target = '_blank';
+      repoA.rel = 'noopener noreferrer';
+      repoA.className = 'btn btn-secondary btn-sm';
+      repoA.textContent = 'GitHub Repo \u2197';
+      actionsWrap.appendChild(repoA);
+    }
   } else {
     const info = DOMAIN_INFO[id];
     kicker.textContent = info.kicker;
@@ -670,10 +658,12 @@ function selectEcosystemNode(id) {
     summary.textContent = info.summary;
 
     info.tags.forEach((t) => {
-      const span = document.createElement('span');
-      span.className = 'tech-tag';
-      span.textContent = t;
-      tagsWrap.appendChild(span);
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tech-tag';
+      btn.textContent = t;
+      btn.addEventListener('click', () => filterByTech(t));
+      tagsWrap.appendChild(btn);
     });
 
     const repoA = document.createElement('a');
@@ -683,16 +673,10 @@ function selectEcosystemNode(id) {
     repoA.className = 'btn btn-primary btn-sm';
     repoA.textContent = 'Explore on GitHub \u2197';
     actionsWrap.appendChild(repoA);
-
-    const filterBtn = document.createElement('a');
-    filterBtn.href = '#projects';
-    filterBtn.className = 'btn btn-secondary btn-sm';
-    filterBtn.textContent = 'Jump to Projects';
-    actionsWrap.appendChild(filterBtn);
   }
 }
 
-/* Projects & Labs Rendering */
+/* Projects Grid */
 function renderProjects() {
   const grid = document.getElementById('projects-grid');
   const techPill = document.getElementById('active-tech-pill');
@@ -717,7 +701,7 @@ function renderProjects() {
   if (filtered.length === 0) {
     const empty = document.createElement('div');
     empty.className = 'project-card';
-    empty.innerHTML = '<h3>No projects match this filter combination</h3><p>Reset the active filter or tech tag to view all 6 repositories and contributions.</p>';
+    empty.innerHTML = '<h3>No projects match that filter</h3><p>Reset the active filter to view all projects and contributions.</p>';
     const resetBtn = document.createElement('button');
     resetBtn.type = 'button';
     resetBtn.className = 'btn btn-primary btn-sm';
@@ -727,6 +711,7 @@ function renderProjects() {
       activeTech = '';
       syncFilterButtons();
       renderProjects();
+      renderStack();
     });
     empty.appendChild(resetBtn);
     grid.appendChild(empty);
@@ -735,12 +720,12 @@ function renderProjects() {
 
   filtered.forEach((p) => {
     const card = document.createElement('article');
-    card.className = 'project-card spotlight-card';
+    card.className = 'project-card spotlight-card glow-border';
 
     const top = document.createElement('div');
     top.className = 'card-top';
     top.innerHTML = `<span class="role-badge ${p.badgeClass}">${p.roleLabel}</span>` +
-      (p.liveUrl ? '<span class="live-indicator">&#9679; LIVE DEPLOYED</span>' : '');
+      (p.liveUrl ? '<span class="live-indicator">&#9679; LIVE</span>' : '');
     card.appendChild(top);
 
     const h3 = document.createElement('h3');
@@ -758,7 +743,7 @@ function renderProjects() {
 
     const tagRow = document.createElement('div');
     tagRow.className = 'tag-row';
-    p.tech.slice(0, 6).forEach((t) => {
+    p.tech.slice(0, 4).forEach((t) => {
       const tagBtn = document.createElement('button');
       tagBtn.type = 'button';
       tagBtn.className = 'tech-tag';
@@ -769,6 +754,14 @@ function renderProjects() {
       });
       tagRow.appendChild(tagBtn);
     });
+    if (p.tech.length > 4) {
+      const moreBtn = document.createElement('button');
+      moreBtn.type = 'button';
+      moreBtn.className = 'tech-tag';
+      moreBtn.textContent = `+${p.tech.length - 4}`;
+      moreBtn.addEventListener('click', () => openProjectModal(p.id));
+      tagRow.appendChild(moreBtn);
+    }
     card.appendChild(tagRow);
 
     const actions = document.createElement('div');
@@ -791,94 +784,75 @@ function renderProjects() {
       actions.appendChild(liveA);
     }
 
-    const repoA = document.createElement('a');
-    repoA.href = p.codeUrl || p.repoUrl;
-    repoA.target = '_blank';
-    repoA.rel = 'noopener noreferrer';
-    repoA.className = 'btn btn-secondary btn-sm';
-    repoA.textContent = 'Code \u2197';
-    actions.appendChild(repoA);
+    if (p.repoUrl) {
+      const repoA = document.createElement('a');
+      repoA.href = p.codeUrl || p.repoUrl;
+      repoA.target = '_blank';
+      repoA.rel = 'noopener noreferrer';
+      repoA.className = 'btn btn-secondary btn-sm';
+      repoA.textContent = 'Code \u2197';
+      actions.appendChild(repoA);
+    }
 
     card.appendChild(actions);
     grid.appendChild(card);
   });
 }
 
-function renderLabs() {
-  const grid = document.getElementById('labs-grid');
-  if (!grid) return;
-  grid.innerHTML = '';
-  LABS.forEach((lab) => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'lab-card';
-    btn.innerHTML = `<strong>${lab.title}</strong><p>${lab.description}</p><span>Inspect Details &rarr;</span>`;
-    btn.addEventListener('click', () => openProjectModal(lab.id));
-    grid.appendChild(btn);
-  });
-}
-
-function renderCerts() {
-  const grid = document.getElementById('certs-grid');
-  if (!grid) return;
-  grid.innerHTML = '';
-  CERTIFICATIONS.forEach((cert) => {
-    const card = document.createElement('article');
-    card.className = 'cert-card spotlight-card';
-
-    const top = document.createElement('div');
-    top.className = 'exp-card-top';
-    top.innerHTML = `<span class="cert-issuer">${cert.issuer}</span><span class="exp-year">${cert.year}</span>`;
-    card.appendChild(top);
-
-    const h4 = document.createElement('h4');
-    h4.textContent = cert.title;
-    card.appendChild(h4);
-
-    if (cert.tags.length) {
-      const row = document.createElement('div');
-      row.className = 'tag-row';
-      cert.tags.forEach((tag) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'tech-tag';
-        btn.textContent = tag;
-        btn.addEventListener('click', () => filterByTech(tag));
-        row.appendChild(btn);
-      });
-      card.appendChild(row);
-    }
-
-    grid.appendChild(card);
-  });
-}
-
+/* Marquee & Clean Stack Pillars */
 function renderStack() {
-  const grid = document.getElementById('stack-grid');
-  if (!grid) return;
-  grid.innerHTML = '';
-  STACK_GROUPS.forEach((group) => {
-    const card = document.createElement('div');
-    card.className = 'stack-card spotlight-card';
-    const h3 = document.createElement('h3');
-    h3.textContent = group.title;
-    card.appendChild(h3);
+  const row1 = document.getElementById('marquee-row-1');
+  const row2 = document.getElementById('marquee-row-2');
+  const pillars = document.getElementById('stack-grid');
 
-    const chips = document.createElement('div');
-    chips.className = 'stack-chips';
-    group.items.forEach((tech) => {
+  const allItems = STACK_GROUPS.flatMap((g) => g.items);
+  const half = Math.ceil(allItems.length / 2);
+  const firstHalf = allItems.slice(0, half);
+  const secondHalf = allItems.slice(half);
+
+  function fillMarquee(targetEl, items) {
+    if (!targetEl) return;
+    targetEl.innerHTML = '';
+    [...items, ...items].forEach((tech) => {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'stack-chip';
+      btn.className = 'marquee-chip';
       btn.textContent = tech;
       if (activeTech && activeTech.toLowerCase() === tech.toLowerCase()) {
         btn.classList.add('selected');
       }
       btn.addEventListener('click', () => filterByTech(tech));
-      chips.appendChild(btn);
+      targetEl.appendChild(btn);
     });
-    card.appendChild(chips);
-    grid.appendChild(card);
+  }
+
+  fillMarquee(row1, firstHalf);
+  fillMarquee(row2, secondHalf);
+
+  if (!pillars) return;
+  pillars.innerHTML = '';
+  STACK_GROUPS.forEach((group) => {
+    const card = document.createElement('div');
+    card.className = 'stack-pillar spotlight-card';
+    const h3 = document.createElement('h3');
+    h3.textContent = group.title;
+    card.appendChild(h3);
+
+    const list = document.createElement('div');
+    list.className = 'stack-list';
+    group.items.forEach((tech) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'stack-inline-btn';
+      btn.textContent = tech;
+      if (activeTech && activeTech.toLowerCase() === tech.toLowerCase()) {
+        btn.classList.add('selected');
+      }
+      btn.addEventListener('click', () => filterByTech(tech));
+      list.appendChild(btn);
+    });
+    card.appendChild(list);
+    pillars.appendChild(card);
   });
 }
 
@@ -895,12 +869,11 @@ function filterByTech(tech) {
   renderProjects();
   renderStack();
   closeProjectModal();
-  const projectsSec = document.getElementById('projects');
-  if (projectsSec) projectsSec.scrollIntoView({ behavior: 'smooth' });
+  document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
   if (activeTech) showToast(`Filtered projects using ${activeTech}`);
 }
 
-/* Case Study Modal */
+/* Modal */
 function openProjectModal(id) {
   const item = getItemById(id);
   const modal = document.getElementById('project-modal');
@@ -984,12 +957,18 @@ function getCommandEntries() {
       type: p.liveUrl ? 'CASE STUDY / LIVE' : 'CASE STUDY',
       action: () => openProjectModal(p.id)
     })),
-    ...LABS.map((l) => ({
-      title: l.title,
-      sub: l.subtitle,
-      type: 'LAB',
-      action: () => openProjectModal(l.id)
+    ...EXTRA_BUILDS.map((b) => ({
+      title: b.title,
+      sub: b.subtitle,
+      type: 'BUILD',
+      action: () => openProjectModal(b.id)
     })),
+    {
+      title: 'Experience, Springer Paper & Leadership',
+      sub: 'ICCCT 2026 Springer · HR & Literary Club Secretary · ArcStack Deputy GS',
+      type: 'SECTION',
+      action: () => document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' })
+    },
     {
       title: 'ATLAS Live Deployment',
       sub: 'https://atlas-one-inky.vercel.app',
@@ -1021,20 +1000,8 @@ function getCommandEntries() {
       action: () => window.open('https://www.linkedin.com/in/shreyas-savant-82a98531a/', '_blank', 'noopener,noreferrer')
     },
     {
-      title: 'Springer Paper — Mars Surface Interpretation (ICCCT 2026)',
-      sub: 'SegFormer-MiT-B0 on Curiosity & Perseverance rover data',
-      type: 'PUBLICATION',
-      action: () => openProjectModal('mars-seg')
-    },
-    {
-      title: 'Experience, Leadership & Certifications',
-      sub: 'HR & Literary Club Secretary, ArcStack Deputy GS, 5 Certifications',
-      type: 'SECTION',
-      action: () => document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' })
-    },
-    {
       title: 'Copy Email (shreyassavant1045@gmail.com)',
-      sub: 'Copy primary email address to clipboard',
+      sub: 'Copy email address to clipboard',
       type: 'ACTION',
       action: () => copyText('shreyassavant1045@gmail.com', 'Email')
     },
@@ -1046,8 +1013,7 @@ function getCommandEntries() {
     }
   ];
 
-  const allTech = Array.from(new Set(STACK_GROUPS.flatMap((g) => g.items)));
-  allTech.forEach((tech) => {
+  Array.from(new Set(STACK_GROUPS.flatMap((g) => g.items))).forEach((tech) => {
     entries.push({
       title: `Filter by ${tech}`,
       sub: 'Jump to matching projects',
@@ -1113,14 +1079,11 @@ function initEvents() {
     });
   });
 
-  const activeTechPill = document.getElementById('active-tech-pill');
-  if (activeTechPill) {
-    activeTechPill.addEventListener('click', () => {
-      activeTech = '';
-      renderProjects();
-      renderStack();
-    });
-  }
+  document.getElementById('active-tech-pill')?.addEventListener('click', () => {
+    activeTech = '';
+    renderProjects();
+    renderStack();
+  });
 
   document.querySelectorAll('[data-open-project]').forEach((btn) => {
     btn.addEventListener('click', () => openProjectModal(btn.dataset.openProject));
@@ -1186,15 +1149,9 @@ function initEvents() {
     });
   });
 
-  document.getElementById('copy-email-hero')?.addEventListener('click', () => {
-    copyText('shreyassavant1045@gmail.com', 'Email');
-  });
-  document.getElementById('copy-email-btn')?.addEventListener('click', () => {
-    copyText('shreyassavant1045@gmail.com', 'Email');
-  });
-  document.getElementById('copy-phone-btn')?.addEventListener('click', () => {
-    copyText('+91 7019864016', 'Phone');
-  });
+  document.getElementById('copy-email-hero')?.addEventListener('click', () => copyText('shreyassavant1045@gmail.com', 'Email'));
+  document.getElementById('copy-email-btn')?.addEventListener('click', () => copyText('shreyassavant1045@gmail.com', 'Email'));
+  document.getElementById('copy-phone-btn')?.addEventListener('click', () => copyText('+91 7019864016', 'Phone'));
 
   document.getElementById('contact-form')?.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -1213,10 +1170,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initTypewriter();
   renderEcosystem();
   renderProjects();
-  renderLabs();
-  renderCerts();
   renderStack();
   initEvents();
   initScrollEffects();
-  initSpotlightAndTilt();
+  initInteractiveMotion();
 });
